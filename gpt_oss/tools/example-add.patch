@@ -1,0 +1,6 @@
+*** Begin Patch
+*** Add File: new_module.py
++def hello():
++    """Simple hello function."""
++    print("Hello, world!")
+*** End Patch

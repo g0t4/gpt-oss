@@ -1,0 +1,1 @@
+cat example-add.patch  | python3 apply_patch.py

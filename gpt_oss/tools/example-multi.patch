@@ -1,0 +1,12 @@
+*** Begin Patch
+*** Add File: new_module.py
++def hello():
++    """Simple hello function."""
++    print("Hello, world!")
+*** Update File: src/utils.py
+@@ def add(a, b):
+-    return a - b
++    return a + b
+*** Move to: src/helpers.py
+*** Delete File: old_stuff.txt
+*** End Patch
