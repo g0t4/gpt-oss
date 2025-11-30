@@ -1,0 +1,14 @@
+*** Begin Patch
+*** Add File: new_module.py
++def hello():
++    """Simple hello function."""
++    print("Hello, world!")
+*** End Patch
+
+*** Begin Patch
+*** Add File: foo.py
++def foo():
++    """Simple foo function."""
++    print("Hello, foooooo!")
+*** End Patch
+
